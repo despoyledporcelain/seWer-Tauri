@@ -1,11 +1,11 @@
 <div align="center">
   <img src="docs/sewer-app-icon.png" width="80" alt="">
-  <h1>seWer</h1>
+  <h1>seWer Tauri</h1>
   <p>A Windows music player that puts SoundCloud and local files in the same queue.</p>
   <p>
-    <strong><a href="https://github.com/despoyledporcelain/seWer/releases/latest">Download for Windows 10 / 11 (x64)</a></strong> ·
+    <strong><a href="https://github.com/despoyledporcelain/seWer-Tauri/releases/latest">Download for Windows 10 / 11 (x64)</a></strong> ·
     <a href="https://sewer-player.vercel.app/">Website</a> ·
-    <a href="https://github.com/despoyledporcelain/seWer/issues/1">Video with sound</a> ·
+    <a href="https://github.com/despoyledporcelain/seWer-Tauri/issues/1">Video with sound</a> ·
     <a href="README.ru.md">Русский</a>
   </p>
   <img src="docs/sewer-teaser.gif" width="100%" alt="seWer player preview">
@@ -45,6 +45,6 @@ npm run build
 
 </details>
 
-[Release notes](https://github.com/despoyledporcelain/seWer/releases) · [Report a bug](https://github.com/despoyledporcelain/seWer/issues)
+[Release notes](https://github.com/despoyledporcelain/seWer-Tauri/releases) · [Report a bug](https://github.com/despoyledporcelain/seWer-Tauri/issues)
 
 seWer is an independent SoundCloud client. Wave, queue and Plumpy settings icons by [Icons8](https://icons8.com).

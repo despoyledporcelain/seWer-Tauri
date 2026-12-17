@@ -535,7 +535,7 @@ fn win_minimize(app: AppHandle) {
 
 #[tauri::command(rename = "open-repository")]
 fn open_repository() -> Result<(), String> {
-    open_browser(windows::core::w!("https://github.com/despoyledporcelain/seWer"))
+    open_browser(windows::core::w!("https://github.com/despoyledporcelain/seWer-Tauri"))
         .map_err(|()| "Could not open the repository".into())
 }
 

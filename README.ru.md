@@ -1,11 +1,11 @@
 <div align="center">
   <img src="docs/sewer-app-icon.png" width="80" alt="">
-  <h1>seWer</h1>
+  <h1>seWer Tauri</h1>
   <p>Плеер для Windows с общей очередью для SoundCloud и музыки с компьютера.</p>
   <p>
-    <strong><a href="https://github.com/despoyledporcelain/seWer/releases/latest">Скачать для Windows 10 / 11 (x64)</a></strong> ·
+    <strong><a href="https://github.com/despoyledporcelain/seWer-Tauri/releases/latest">Скачать для Windows 10 / 11 (x64)</a></strong> ·
     <a href="https://sewer-player.vercel.app/">Сайт</a> ·
-    <a href="https://github.com/despoyledporcelain/seWer/issues/1">Видео со звуком</a> ·
+    <a href="https://github.com/despoyledporcelain/seWer-Tauri/issues/1">Видео со звуком</a> ·
     <a href="README.md">English</a>
   </p>
   <img src="docs/sewer-teaser.gif" width="100%" alt="Интерфейс плеера seWer">
@@ -45,6 +45,6 @@ npm run build
 
 </details>
 
-[История версий](https://github.com/despoyledporcelain/seWer/releases) · [Сообщить об ошибке](https://github.com/despoyledporcelain/seWer/issues)
+[История версий](https://github.com/despoyledporcelain/seWer-Tauri/releases) · [Сообщить об ошибке](https://github.com/despoyledporcelain/seWer-Tauri/issues)
 
 seWer — независимый клиент SoundCloud. Значки волны, очереди и Plumpy для настроек предоставлены [Icons8](https://icons8.com).
