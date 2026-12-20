@@ -1,0 +1,30 @@
+@font-face { font-family: Inter; src: url(/fonts/inter.ttf) }
+* { box-sizing: border-box }
+body {
+  margin: 0; height: 100vh; color: #faf8ff; font: 15px Inter, sans-serif;
+  background: radial-gradient(ellipse at 50% 25%, #453856, transparent 56%), #0c0b10;
+  border: 1px solid #ffffff20; border-radius: 22px; user-select: none;
+}
+header { display: flex; align-items: center; padding: 9px 14px 0 24px }
+strong { margin-right: auto; pointer-events: none }
+button { font: inherit; border: 0; border-radius: 30px; cursor: pointer; transition: background .18s, transform .18s }
+header button { width: 40px; height: 40px; background: transparent; color: #ded8eb; font-size: 21px }
+#lang { font-size: 13px }
+header button:hover { background: #ffffff19 }
+#close:hover { background: #ae3450 }
+main { text-align: center; display: flex; flex-direction: column; align-items: center; padding-top: 7vh }
+.record {
+  display: grid; place-items: center; width: 27vh; aspect-ratio: 1; border-radius: 50%;
+  border: 1px solid #ffffff42; box-shadow: 0 18px 48px #0008, 0 0 70px #decaff24;
+  background: repeating-radial-gradient(#0000 0 2px,#ffffff12 3px 4px),
+    conic-gradient(from 25deg,#111016,#706880,#141318 24%,#08070c 46%,#635b70,#15141a 77%,#111016);
+}
+img { width: 44%; border-radius: 50%; background: #14131a }
+h1 { font-size: 39px; letter-spacing: -1.6px; margin: 36px 0 12px }
+p { line-height: 1.55; max-width: 460px; margin: 0; color: #c8c3d1; text-wrap: balance }
+#action { margin: 30px 0 15px; padding: 16px 31px; font-weight: 650; color: #191423; background: #ede5ff }
+#action:hover { background: white; transform: translateY(-2px) }
+#action:active { transform: scale(.98) }
+#status { font-size: 13px; color: #aaa4b7 }
+input { margin-top: 10px; width: 620px; max-width: 90%; padding: 9px; color: white; background: #ffffff0e; border: 1px solid #ffffff26; border-radius: 10px }
+@media (prefers-reduced-motion: reduce) { button { transition: none } }

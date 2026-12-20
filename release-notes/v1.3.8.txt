@@ -1,0 +1,5 @@
+Последнее обновление seWer на Tauri. После установки воспроизведение в этой версии станет недоступно. Вместо плеера откроется экран перехода на seWer для Windows x64 на C++.
+
+Нажми «Скачать seWer для Windows» и запусти seWer-Setup.exe из загрузок браузера. Если новый плеер уже установлен, нажми «Открыть seWer». Автозапуск Tauri отключится. Автоматического переноса настроек нет.
+
+Final Tauri update. This replaces playback with a download screen for the C++ version. Run seWer-Setup.exe from your browser downloads. Tauri autostart will be disabled. Settings are not transferred automatically.
